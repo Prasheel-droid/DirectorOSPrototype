@@ -1,0 +1,10 @@
+{
+  "description": "A creative studio platform for planning and managing video productions, helping filmmakers organize projects, teams, schedules, and production resources.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
